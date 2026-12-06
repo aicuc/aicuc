@@ -28,8 +28,9 @@ Every atlas below runs **100% client-side with zero external runtime dependencie
 
 ---
 
-## 🛠️ More Open-Source Projects
+## 🛠️ More Interactive 3D & Native Open-Source Projects
 
+- **🏮 [Simiao · 云禅古寺 (Cloud Zen Temple)](https://github.com/aicuc/simiao)** ([Live 3D Sanctuary](https://aicuc.github.io/simiao/)) — Interactive 3D Zen Wishing Sanctuary built with React 19, Three.js & procedural Web Audio: walk through 5 candlelit halls, light incense, tap the cyber wooden fish & tuned singing bowls, draw fortune slips, and unbox celestial wish packs.
 - **✨ [Sensy · 感官爽感沉浸模拟馆](https://github.com/aicuc/sensy)** ([Live](https://aicuc.github.io/sensy/)) — Interactive procedural audio-visual sensory simulation museum covering 415 tactile & acoustic micro-experiences.
 - **🧹 [LightClean · 轻舟清理](https://github.com/aicuc/LightClean)** — Native SwiftUI macOS disk & developer cache cleaner built with zero bloat.
 
